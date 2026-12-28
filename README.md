@@ -16,13 +16,13 @@ A Terraform module for managing the account level [Amazon EBS encryption by defa
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.8, < 7.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0, < 7.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.8, < 7.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.0, < 7.0 |
 
 ---
 
@@ -34,7 +34,7 @@ Enable EBS encryption by default using the module default:
 
 ```hcl
 module "ebs_global" {
-  source = "git::https://github.com/virsas/terraform-aws-ebs-global.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ebs-global.git?ref=v3.0"
 }
 ```
 
@@ -54,7 +54,7 @@ provider "aws" {
 }
 
 module "ebs_global_ireland" {
-  source = "git::https://github.com/virsas/terraform-aws-ebs-global.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ebs-global.git?ref=v3.0"
 
   providers = {
     aws = aws.ireland
@@ -64,7 +64,7 @@ module "ebs_global_ireland" {
 }
 
 module "ebs_global_frankfurt" {
-  source = "git::https://github.com/virsas/terraform-aws-ebs-global.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-ebs-global.git?ref=v3.0"
 
   providers = {
     aws = aws.frankfurt
